@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alber | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            color: #f1f5f9;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background-color: #0f172a;
+        }
+
+        nav h2 {
+            font-size: 24px;
+            color: #3b82f6;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3b82f6;
+        }
+
+        .hero {
+            padding: 100px 80px;
+            max-width: 1100px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero h3 {
+            font-weight: normal;
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2563eb;
+        }
+
+        section {
+            padding: 80px;
+            max-width: 1100px;
+        }
+
+        section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #3b82f6;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #0f172a;
+            margin-top: 50px;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero, section {
+                padding: 40px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>Alber</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Alber</h1>
+        <h3>MCA Student | Aspiring Software Developer | Machine Learning Enthusiast</h3>
+
+        <p>
+            I am a motivated and detail-oriented Master of Computer Applications (MCA) student 
+            with a strong foundation in programming, software development, and data science. 
+            I am passionate about building intelligent systems that solve real-world problems 
+            and create meaningful impact.
+        </p>
+
+        <p>
+            My interests include Machine Learning, Web Development, Cloud Computing, and 
+            Backend Systems. I enjoy working on projects that challenge my problem-solving 
+            abilities and help me grow as a developer.
+        </p>
+
+        <p>
+            Currently seeking internship opportunities where I can contribute, learn from 
+            experienced professionals, and strengthen my practical industry skills.
+        </p>
+
+        <a href="#" class="btn">Download Resume</a>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            I have experience working with Python, Java, and web technologies to develop 
+            responsive and efficient applications. My academic background has helped me 
+            understand data structures, algorithms, database systems, and software engineering principles.
+            
+            I believe in continuous learning and consistently work on improving my technical 
+            and analytical skills.
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+            <strong>Master of Computer Applications (MCA)</strong><br>
+            Focus Areas: Machine Learning, Data Science, Cloud Computing
+            <br><br>
+            <strong>Bachelor’s Degree in Computer Science</strong><br>
+            Built foundational knowledge in programming, networking, and database systems.
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="card">
+            <strong>Programming:</strong> Python, Java<br>
+            <strong>Web Development:</strong> HTML, CSS, JavaScript, Django<br>
+            <strong>Database:</strong> MySQL, MongoDB<br>
+            <strong>Machine Learning:</strong> Regression, Classification, Data Preprocessing<br>
+            <strong>Cloud & Tools:</strong> AWS (EC2, S3), Git, Linux
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="card">
+            <strong>Salary Prediction System</strong><br>
+            Developed a machine learning model using Linear Regression to predict salaries 
+            based on experience and other factors.
+            <br><br>
+
+            <strong>Sentiment Analysis Project</strong><br>
+            Built a sentiment analysis pipeline in Jupyter Notebook using real-world product review data.
+            <br><br>
+
+            <strong>Django API Integration</strong><br>
+            Created a web application that fetches and displays data from a public API.
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+            Email: yourmail@example.com<br>
+            LinkedIn: linkedin.com/in/yourprofile<br>
+            GitHub: github.com/yourusername
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Alber | Portfolio
+    </footer>
+
+</body>
+</html>
